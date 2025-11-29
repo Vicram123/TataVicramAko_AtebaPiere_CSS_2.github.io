@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Art Gallery</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1 id="main-title" class="title">Art Gallery</h1>
+      <nav>
+        <a href="index.html">Home</a> |
+        <a href="gallery.html">Gallery</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="intro">
+        <h2>Exploring Urban Landscapes Through Art</h2>
+      </section>
+
+      <section class="gallery">
+        <!-- Positioning Examples -->
+        <div class="artwork static">
+          <img src="images/1.jpg" alt="city1" class="art-img" />
+          <figcaption>Static Position - City Skyline</figcaption>
+        </div>
+
+        <div class="artwork relative">
+          <img src="images/2.jpg" alt="city2" class="art-img" />
+          <figcaption>Relative Position - Urban Streets</figcaption>
+        </div>
+
+        <div class="artwork absolute">
+          <img src="images/3.jpg" alt="city3" class="art-img" />
+          <figcaption>Absolute Position - Night Lights</figcaption>
+        </div>
+
+        <div class="artwork sticky">
+          <img src="images/4.jpg" alt="city4" class="art-img" />
+          <figcaption>Sticky Position - Morning Commute</figcaption>
+        </div>
+
+        <!-- Z-index Stack -->
+        <div class="z-stack-inline">
+          <div class="z-box z-nl">
+            <img src="images/5.jpg" alt="Background Layer" />
+            <figcaption>z-index: -1</figcaption>
+          </div>
+          <div class="z-box z-0">
+            <img src="images/6.jpg" alt="Middle Layer" />
+            <figcaption>z-index: 0</figcaption>
+          </div>
+          <div class="z-box z-1">
+            <img src="images/7.jpg" alt="Foreground Layer" />
+            <figcaption>z-index: 1</figcaption>
+          </div>
+          <div class="z-box z-2">
+            <img src="images/8.jpg" alt="Top Layer" />
+            <figcaption>z-index: 2</figcaption>
+          </div>
+        </div>
+
+        <!-- Iframe Example -->
+        <div class="iframe-box">
+          <iframe
+            src="images/10.jpg"
+            class="art-iframe"
+            title="Interactive City Art"
+          ></iframe>
+          <figcaption>Interactive Cityscape (iframe)</figcaption>
+        </div>
+      </section>
+      <!-- Visibility Example -->
+      <div class="hidden-player">
+        <img src="images/9.jpg" alt="hidden artwork" class="art-img" />
+        <figcaption>This artwork is hidden (visibility: hidden)</figcaption>
+      </div>
+      <!-- Floating and Clear Examples -->
+      <div class="floating-box">
+        <p>Floating Box Example</p>
+        <p>This demonstrates float property usage</p>
+      </div>
+
+      <div class="clear-box">
+        <p>Clear Box Example</p>
+        <p>This box clears the float above it</p>
+      </div>
+    </main>
+
+    <footer class="fixed-footer">
+      <p>&copy; 2025 Laurea WSD | Art Gallery. All Rights Reserved.</p>
+      <span id="live-clock">Loading time...</span>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
